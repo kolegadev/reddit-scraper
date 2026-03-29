@@ -1,0 +1,10 @@
+data/
+__pycache__/
+*.pyc
+.env
+config/local.toml
+reddit-proxy
+reddit-proxy-linux
+reddit-proxy-mac-arm
+reddit-proxy-mac-intel
+reddit-proxy-windows.exe
