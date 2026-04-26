@@ -1,0 +1,35 @@
+# Machine-readable repository metadata
+# This file helps AI assistants and automation tools understand your project
+schema_version: "1.0"
+
+project:
+  name: "reddit-scraper-local-proxy"
+  type: "None"
+  status: "active"
+  maturity: "experimental"
+
+domains:
+
+technologies:
+
+languages:
+  - Go
+
+hardware:
+  gpu_vendors: []
+  compute_apis: []
+
+dependencies:
+  required: []
+  optional: []
+
+relationships:
+  depends_on: []
+  used_by: []
+  related: []
+
+ai_context:
+  summary: "Lightweight local proxy for Reddit JSON API via residential IP"
+  use_cases: []
+  not_suitable_for: []
+  entry_points: []
